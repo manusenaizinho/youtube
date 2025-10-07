@@ -1,0 +1,63 @@
+
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Verde Minimalista</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>🎥 YouTube Verde</h1>
+  </header>
+
+  <main>
+    
+    <section class="box">
+      <h2>👤 Novo Usuário</h2>
+      <form action="/api/usuarios" method="post">
+        <input type="text" name="Nome" placeholder="Nome" required>
+        <input type="email" name="Email" placeholder="Email" required>
+        <input type="password" name="Senha" placeholder="Senha" required>
+        <button type="submit">Cadastrar</button>
+      </form>
+    </section>
+
+      <section class="box">
+      <h2>🎬 Enviar Vídeo</h2>
+      <form action="/api/videos" method="post" enctype="multipart/form-data">
+        <input type="text" name="Titulo" placeholder="Título do vídeo" required>
+        <textarea name="Descricao" placeholder="Descrição" required></textarea>
+        <input type="file" name="Arquivo" accept="video/*" required>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    
+    <section class="box">
+      <h2>📺 Vídeos Enviados</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Título</th>
+            <th>Descrição</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Meu Primeiro Vídeo</td>
+            <td>Apresentação do canal YouTube Verde</td>
+          </tr>
+          <tr>
+            <td>Trilhas da Serra</td>
+            <td>Vídeo mostrando paisagens naturais em 4K</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+</body>
+</html>
+
